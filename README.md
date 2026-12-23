@@ -1,5 +1,7 @@
 # 2027 U.S. RV Length Limits — Aggregate Study
 
+[![DOI](https://zenodo.org/badge/github/1508132208.svg)](https://doi.org/10.5281/zenodo.25552831)
+
 **Publisher:** CampGauge (campgauge.com) · **Catalog release:** v7 · **Catalog generated:** 2026-12-18T14:59:45.932Z
 **Canonical report:** https://campgauge.com/reports/2027-rv-length-limits/
 
