@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these aggregate tables or methodology, please cite this work."
+type: dataset
+title: "2027 U.S. RV Length Limits Aggregate Study (CampGauge Catalog v7)"
+authors:
+  - name: "CampGauge"
+    website: "https://campgauge.com"
+publisher:
+  name: "CampGauge"
+version: "1.0.0"
+date-released: "2026-12-18"
+url: "https://campgauge.com/reports/2027-rv-length-limits/"
+repository-artifact: "https://campgauge.com/reports/2027-rv-length-limits/"
+license: "CC-BY-4.0"
+keywords:
+  - RV campgrounds
+  - RV length limits
+  - travel trailer
+  - motorhome
+  - United States

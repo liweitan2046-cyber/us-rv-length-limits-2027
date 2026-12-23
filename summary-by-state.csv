@@ -1,0 +1,51 @@
+state,state_name,directory_campgrounds,with_trailer_cap,trailer_30ft_pass_rate_pct,with_motorhome_or_rv_cap,motorhome_30ft_pass_rate_pct
+AK,"Alaska",54,1,100.0,1,100.0
+AL,"Alabama",28,2,100.0,2,100.0
+AR,"Arkansas",114,10,100.0,11,100.0
+AZ,"Arizona",148,7,85.7,9,77.8
+CA,"California",663,37,67.6,40,85.0
+CO,"Colorado",248,13,76.9,15,93.3
+CT,"Connecticut",3,0,,0,
+DE,"Delaware",5,0,,0,
+FL,"Florida",43,2,50.0,4,100.0
+GA,"Georgia",72,2,100.0,2,100.0
+HI,"Hawaii",6,0,,0,
+IA,"Iowa",32,0,,0,
+ID,"Idaho",218,5,100.0,6,100.0
+IL,"Illinois",26,1,100.0,1,100.0
+IN,"Indiana",4,1,100.0,1,100.0
+KS,"Kansas",45,2,100.0,2,100.0
+KY,"Kentucky",45,2,100.0,2,100.0
+LA,"Louisiana",3,0,,0,
+MA,"Massachusetts",7,0,,0,
+MD,"Maryland",66,3,66.7,3,100.0
+ME,"Maine",9,1,0.0,1,0.0
+MI,"Michigan",114,7,100.0,7,100.0
+MN,"Minnesota",45,3,100.0,4,100.0
+MO,"Missouri",75,8,100.0,9,100.0
+MS,"Mississippi",46,3,100.0,4,100.0
+MT,"Montana",204,4,100.0,6,83.3
+NC,"North Carolina",66,8,75.0,9,88.9
+ND,"North Dakota",15,1,100.0,1,100.0
+NE,"Nebraska",6,0,,0,
+NH,"New Hampshire",18,1,100.0,1,100.0
+NJ,"New Jersey",5,0,,0,
+NM,"New Mexico",50,3,66.7,3,100.0
+NV,"Nevada",35,1,100.0,2,100.0
+NY,"New York",6,0,,0,
+OH,"Ohio",12,1,100.0,1,100.0
+OK,"Oklahoma",78,6,100.0,6,100.0
+OR,"Oregon",329,13,69.2,14,78.6
+PA,"Pennsylvania",40,0,,0,
+RI,"Rhode Island",6,0,,0,
+SC,"South Carolina",18,2,100.0,2,100.0
+SD,"South Dakota",11,1,100.0,2,100.0
+TN,"Tennessee",67,7,71.4,7,71.4
+TX,"Texas",147,12,83.3,12,83.3
+UT,"Utah",313,17,94.1,17,94.1
+VA,"Virginia",54,5,100.0,4,100.0
+VT,"Vermont",8,0,,0,
+WA,"Washington",202,10,80.0,12,100.0
+WI,"Wisconsin",44,3,100.0,3,100.0
+WV,"West Virginia",46,1,100.0,1,100.0
+WY,"Wyoming",137,3,100.0,9,77.8

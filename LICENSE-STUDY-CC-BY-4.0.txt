@@ -1,0 +1,14 @@
+CampGauge — 2027 U.S. RV Length Limits Aggregate Study
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope: This license applies ONLY to CampGauge's original aggregate analysis, CSV tables and
+documentation in this directory. It does not apply to any underlying U.S. Government works
+(for example Recreation.gov / RIDB or National Park Service records), for which CampGauge makes
+no copyright claim: "No claim to original U.S. Government works." No endorsement by the U.S.
+Government is implied.
+
+This package contains aggregate statistics only. It does not distribute or sublicense raw
+campground-level or campsite-level RIDB/NPS records. Attribution must credit CampGauge and link
+to https://campgauge.com/reports/2027-rv-length-limits/. Live availability not checked.

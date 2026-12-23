@@ -1,0 +1,11 @@
+rig_type,length_ft,with_cap,pass,pass_rate_pct,rejected,zero_margin
+travel_trailer,20,209,207,99.0,2,4
+travel_trailer,25,209,193,92.3,16,5
+travel_trailer,30,209,176,84.2,33,14
+travel_trailer,35,209,156,74.6,53,15
+travel_trailer,40,209,136,65.1,73,14
+motorhome,20,236,233,98.7,3,3
+motorhome,25,236,226,95.8,10,5
+motorhome,30,236,214,90.7,22,17
+motorhome,35,236,191,80.9,45,20
+motorhome,40,236,166,70.3,70,25
